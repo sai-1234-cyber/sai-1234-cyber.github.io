@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#191919">
+  <title>Passcode Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="screen">
+    <section class="header" aria-label="Demo passcode">
+      <h1>Enter iPad Passcode</h1>
+      <p>Authenticate to delete Roblox</p>
+
+      <div class="dots" id="dots" aria-label="Demo passcode progress">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+
+      <div class="demo-label">DEMO • TEST DATA ONLY</div>
+    </section>
+
+    <section class="keypad" aria-label="Number keypad">
+      <button class="key" data-key="1"><b>1</b></button>
+      <button class="key" data-key="2"><b>2</b><small>ABC</small></button>
+      <button class="key" data-key="3"><b>3</b><small>DEF</small></button>
+
+      <button class="key" data-key="4"><b>4</b><small>GHI</small></button>
+      <button class="key" data-key="5"><b>5</b><small>JKL</small></button>
+      <button class="key" data-key="6"><b>6</b><small>MNO</small></button>
+
+      <button class="key" data-key="7"><b>7</b><small>PQRS</small></button>
+      <button class="key" data-key="8"><b>8</b><small>TUV</small></button>
+      <button class="key" data-key="9"><b>9</b><small>WXYZ</small></button>
+
+      <button class="key zero" data-key="0"><b>0</b></button>
+    </section>
+
+    <button class="cancel" id="cancel">Cancel</button>
+
+    <div class="status" id="status" aria-live="polite"></div>
+
+    <details class="history">
+      <summary>Demo test history</summary>
+      <div id="historyList"></div>
+      <button id="clearHistory" class="clear-history">Clear test history</button>
+    </details>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
